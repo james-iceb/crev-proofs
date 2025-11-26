@@ -1,0 +1,16 @@
+----- BEGIN CREV PROOF -----
+kind: trust
+version: -1
+date: 2025-11-26T09:01:08.969213531+00:00
+from:
+  id-type: crev
+  id: AFscjRKRjPMBozzgLVuFg08h74mvEZDc3W-XlJQOQbE
+ids:
+- id-type: crev
+  id: FYlr8YoYGVvDwHQxqEIs89reKKDy-oWisoO0qXXEfHE
+  url: https://github.com/dpc/crev-proofs
+trust: medium
+----- SIGN CREV PROOF -----
+e_g8w9g_em5xVxQUzX6d9nM02uk9LUHqVneTipLePtNiY2GzNMeYxbcKnZFs_Vxsd_zhl47fUvqBHyWXr7xABQ
+----- END CREV PROOF -----
+
